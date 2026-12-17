@@ -1,0 +1,161 @@
+order_id,customer_name,city,product,category,quantity,unit_price,status,order_date
+1001,Ashik Islam,Dhaka,1080p Webcam,Electronics,1,55.0,completed,2026-02-22
+1002,Riya Mia,Barishal,Wireless Mouse,Electronics,2,35.5,completed,2026-02-17
+1003,Arif Akter,Chattogram,Mechanical Keyboard,Electronics,2,85.0,pending,2026-10-07
+1004,Jannat Akter,Chattogram,1080p Webcam,Electronics,3,55.0,completed,2026-03-23
+1005,Hasib Chowdhury,Dhaka,USB-C Hub,Electronics,1,29.0,pending,2026-02-22
+1006,Karim Chowdhury,Dhaka,Smart LED Strip,Home Office,1,32.0,completed,2026-01-23
+1007,Sharmin Sarker,Chattogram,Wireless Charger Pad,Electronics,1,27.5,completed,2026-11-18
+1008,Sumaiya Das,Barishal,Ergonomic Chair Cushion,Home Office,1,38.0,completed,2026-12-05
+1009,Tania Talukder,Dhaka,Wireless Mouse,Electronics,4,35.5,refunded,2026-07-14
+1010,Imran Sarker,Sylhet,Portable SSD 1TB,Electronics,1,95.0,completed,2026-12-10
+1011,Imran Mia,Rangpur,"Laptop Sleeve 15""",Accessories,1,22.0,completed,2026-10-01
+1012,Sharmin Akter,Dhaka,Bluetooth Speaker,Electronics,1,48.0,refunded,2026-10-13
+1013,Tania Begum,Dhaka,Phone Tripod Stand,Accessories,3,24.0,completed,2026-01-17
+1014,Tasnim Rahman,Chattogram,Wireless Mouse,Electronics,1,35.5,cancelled,2026-06-11
+1015,Arif Begum,Chattogram,Wireless Charger Pad,Electronics,4,27.5,completed,2026-05-16
+1016,Tanvir Akter,Rajshahi,Monitor Stand,Home Office,1,60.0,completed,2026-10-26
+1017,Mehedi Rahman,Dhaka,USB-C Hub,Electronics,2,29.0,completed,2026-01-25
+1018,Sabina Islam,Dhaka,USB-C Hub,Electronics,3,29.0,completed,2026-02-02
+1019,Mehedi Chowdhury,Sylhet,Desk Lamp,Home Office,2,45.0,cancelled,2026-01-06
+1020,Riya Mia,Dhaka,Wireless Charger Pad,Electronics,2,27.5,completed,2026-11-25
+1021,Shakib Islam,Dhaka,USB-C Hub,Electronics,2,29.0,cancelled,2026-05-15
+1022,Sajid Talukder,Dhaka,Wireless Charger Pad,Electronics,1,27.5,completed,2026-11-24
+1023,Sajid Uddin,Dhaka,Portable SSD 1TB,Electronics,3,95.0,completed,2026-09-29
+1024,Anika Ahmed,Sylhet,Desk Lamp,Home Office,1,45.0,refunded,2026-06-07
+1025,Tania Ahmed,Dhaka,Ergonomic Chair Cushion,Home Office,4,38.0,completed,2026-09-06
+1026,Mahmud Islam,Mymensingh,Monitor Stand,Home Office,3,60.0,completed,2026-09-01
+1027,Maliha Hossain,Dhaka,Smart LED Strip,Home Office,2,32.0,cancelled,2026-10-04
+1028,Nayeem Mia,Rajshahi,Cable Organizer Kit,Accessories,1,16.5,cancelled,2026-11-29
+1029,Nusrat Sarker,Barishal,Desk Lamp,Home Office,1,45.0,completed,2026-06-23
+1030,Rahim Uddin,Chattogram,Ergonomic Chair Cushion,Home Office,1,38.0,completed,2026-11-20
+1031,Nadia Akter,Dhaka,Mechanical Keyboard,Electronics,4,85.0,completed,2026-05-02
+1032,Imran Begum,Chattogram,Monitor Stand,Home Office,1,60.0,refunded,2026-10-20
+1033,Fahim Sarker,Dhaka,Desk Lamp,Home Office,3,45.0,completed,2026-02-19
+1034,Riya Chowdhury,Dhaka,Bluetooth Speaker,Electronics,2,48.0,pending,2026-12-11
+1035,Ashik Begum,Dhaka,Bluetooth Speaker,Electronics,3,48.0,pending,2026-02-25
+1036,Tania Akter,Dhaka,Desk Lamp,Home Office,1,45.0,completed,2026-08-25
+1037,Tania Bhuiyan,Rangpur,Desk Lamp,Home Office,3,45.0,refunded,2026-02-20
+1038,Nadia Begum,Mymensingh,Smart LED Strip,Home Office,1,32.0,completed,2026-05-02
+1039,Sadia Chowdhury,Chattogram,Noise-Cancelling Headset,Electronics,4,120.0,refunded,2026-03-26
+1040,Mehedi Ahmed,Mymensingh,1080p Webcam,Electronics,4,55.0,pending,2026-05-27
+1041,Jannat Mia,Mymensingh,Phone Tripod Stand,Accessories,2,24.0,pending,2026-03-21
+1042,Arif Hasan,Dhaka,Mechanical Keyboard,Electronics,2,85.0,completed,2026-06-10
+1043,Nadia Ahmed,Sylhet,Monitor Stand,Home Office,4,60.0,completed,2026-01-30
+1044,Sajid Islam,Barishal,Wireless Mouse,Electronics,2,35.5,completed,2026-05-01
+1045,Mehedi Islam,Rangpur,Ergonomic Chair Cushion,Home Office,1,38.0,completed,2026-11-14
+1046,Karim Chowdhury,Sylhet,Ergonomic Chair Cushion,Home Office,2,38.0,refunded,2026-04-15
+1047,Riya Mia,Dhaka,1080p Webcam,Electronics,1,55.0,completed,2026-06-03
+1048,Rashed Rahman,Rangpur,Wireless Charger Pad,Electronics,1,27.5,completed,2026-10-16
+1049,Farhana Islam,Chattogram,Monitor Stand,Home Office,1,60.0,refunded,2026-02-05
+1050,Zahin Akter,Dhaka,USB-C Hub,Electronics,1,29.0,completed,2026-06-04
+1051,Sumaiya Talukder,Sylhet,Mechanical Keyboard,Electronics,2,85.0,completed,2026-12-06
+1052,Farhana Das,Dhaka,Wireless Mouse,Electronics,4,35.5,pending,2026-03-21
+1053,Imran Hasan,Sylhet,Cable Organizer Kit,Accessories,1,16.5,pending,2026-05-16
+1054,Sajid Sarker,Dhaka,Wireless Charger Pad,Electronics,3,27.5,completed,2026-08-05
+1055,Mahmud Hasan,Dhaka,Portable SSD 1TB,Electronics,3,95.0,completed,2026-05-15
+1056,Sadia Mia,Chattogram,Cable Organizer Kit,Accessories,1,16.5,completed,2026-02-08
+1057,Zahin Mia,Rangpur,Monitor Stand,Home Office,1,60.0,completed,2026-10-10
+1058,Tanvir Chowdhury,Dhaka,1080p Webcam,Electronics,1,55.0,refunded,2026-01-21
+1059,Zahin Rahman,Dhaka,Noise-Cancelling Headset,Electronics,2,120.0,completed,2026-10-14
+1060,Zahin Bhuiyan,Chattogram,Ergonomic Chair Cushion,Home Office,3,38.0,refunded,2026-05-02
+1061,Sabina Hossain,Mymensingh,Phone Tripod Stand,Accessories,1,24.0,completed,2026-04-02
+1062,Sharmin Das,Dhaka,Wireless Charger Pad,Electronics,1,27.5,completed,2026-05-08
+1063,Imran Hossain,Khulna,Wireless Mouse,Electronics,1,35.5,completed,2026-08-29
+1064,Tania Akter,Khulna,Desk Lamp,Home Office,1,45.0,pending,2026-04-27
+1065,Tania Ahmed,Sylhet,Bluetooth Speaker,Electronics,1,48.0,refunded,2026-05-23
+1066,Nusrat Begum,Chattogram,"Laptop Sleeve 15""",Accessories,5,22.0,completed,2026-01-15
+1067,Farhana Das,Mymensingh,USB-C Hub,Electronics,2,29.0,cancelled,2026-01-20
+1068,Farhana Uddin,Chattogram,Cable Organizer Kit,Accessories,3,16.5,completed,2026-09-19
+1069,Farhana Chowdhury,Barishal,Noise-Cancelling Headset,Electronics,1,120.0,pending,2026-01-01
+1070,Sajid Das,Khulna,"Laptop Sleeve 15""",Accessories,3,22.0,pending,2026-12-10
+1071,Arif Rahman,Chattogram,"Laptop Sleeve 15""",Accessories,4,22.0,completed,2026-12-06
+1072,Sabina Islam,Rajshahi,1080p Webcam,Electronics,2,55.0,completed,2026-06-17
+1073,Mehedi Mia,Dhaka,USB-C Hub,Electronics,1,29.0,completed,2026-07-14
+1074,Riya Mia,Rangpur,Ergonomic Chair Cushion,Home Office,2,38.0,completed,2026-01-01
+1075,Mitu Hasan,Dhaka,Phone Tripod Stand,Accessories,2,24.0,completed,2026-08-27
+1076,Rashed Sarker,Sylhet,Monitor Stand,Home Office,2,60.0,refunded,2026-03-28
+1077,Riya Islam,Dhaka,"Laptop Sleeve 15""",Accessories,2,22.0,completed,2026-05-01
+1078,Riya Hasan,Dhaka,Noise-Cancelling Headset,Electronics,1,120.0,completed,2026-09-01
+1079,Sumaiya Bhuiyan,Khulna,Desk Lamp,Home Office,1,45.0,completed,2026-04-10
+1080,Hasib Mia,Chattogram,Bluetooth Speaker,Electronics,1,48.0,completed,2026-01-03
+1081,Zahin Talukder,Barishal,Wireless Charger Pad,Electronics,1,27.5,completed,2026-04-01
+1082,Tasnim Mia,Chattogram,Mechanical Keyboard,Electronics,2,85.0,refunded,2026-03-04
+1083,Rashed Hossain,Khulna,"Laptop Sleeve 15""",Accessories,2,22.0,completed,2026-06-12
+1084,Nayeem Das,Chattogram,Smart LED Strip,Home Office,3,32.0,completed,2026-10-08
+1085,Rashed Das,Dhaka,Smart LED Strip,Home Office,2,32.0,completed,2026-05-07
+1086,Mahmud Begum,Dhaka,Phone Tripod Stand,Accessories,2,24.0,completed,2026-05-21
+1087,Rashed Islam,Rajshahi,Noise-Cancelling Headset,Electronics,1,120.0,completed,2026-10-04
+1088,Karim Hossain,Dhaka,Bluetooth Speaker,Electronics,2,48.0,pending,2026-02-02
+1089,Jannat Chowdhury,Dhaka,Desk Lamp,Home Office,1,45.0,completed,2026-08-04
+1090,Mehedi Das,Khulna,Cable Organizer Kit,Accessories,1,16.5,refunded,2026-10-22
+1091,Mehedi Sarker,Dhaka,Portable SSD 1TB,Electronics,1,95.0,completed,2026-08-03
+1092,Maliha Mia,Rajshahi,Phone Tripod Stand,Accessories,2,24.0,completed,2026-04-23
+1093,Imran Chowdhury,Chattogram,Bluetooth Speaker,Electronics,1,48.0,completed,2026-07-27
+1094,Sharmin Hossain,Barishal,Wireless Charger Pad,Electronics,1,27.5,completed,2026-01-14
+1095,Anika Chowdhury,Sylhet,"Laptop Sleeve 15""",Accessories,1,22.0,completed,2026-03-11
+1096,Sabina Sarker,Dhaka,1080p Webcam,Electronics,1,55.0,completed,2026-06-17
+1097,Shakib Talukder,Barishal,1080p Webcam,Electronics,3,55.0,pending,2026-05-10
+1098,Mahmud Islam,Chattogram,Cable Organizer Kit,Accessories,2,16.5,cancelled,2026-06-29
+1099,Tania Begum,Dhaka,"Laptop Sleeve 15""",Accessories,1,22.0,completed,2026-05-07
+1100,Arif Bhuiyan,Dhaka,USB-C Hub,Electronics,1,29.0,completed,2026-02-28
+1101,Fahim Akter,Chattogram,1080p Webcam,Electronics,3,55.0,completed,2026-11-07
+1102,Sharmin Mia,Dhaka,Smart LED Strip,Home Office,1,32.0,completed,2026-10-24
+1103,Rahim Das,Dhaka,"Laptop Sleeve 15""",Accessories,4,22.0,completed,2026-04-12
+1104,Karim Uddin,Rajshahi,"Laptop Sleeve 15""",Accessories,1,22.0,pending,2026-06-04
+1105,Sabina Begum,Sylhet,Wireless Mouse,Electronics,3,35.5,completed,2026-01-22
+1106,Nusrat Khan,Chattogram,Portable SSD 1TB,Electronics,1,95.0,completed,2026-01-07
+1107,Sabina Chowdhury,Khulna,Wireless Mouse,Electronics,1,35.5,completed,2026-08-24
+1108,Hasib Hossain,Chattogram,Cable Organizer Kit,Accessories,2,16.5,completed,2026-11-12
+1109,Tasnim Das,Chattogram,Desk Lamp,Home Office,2,45.0,pending,2026-10-31
+1110,Imran Rahman,Barishal,Smart LED Strip,Home Office,4,32.0,completed,2026-08-19
+1111,Tania Talukder,Chattogram,Ergonomic Chair Cushion,Home Office,2,38.0,completed,2026-09-11
+1112,Sabina Rahman,Dhaka,Noise-Cancelling Headset,Electronics,1,120.0,completed,2026-05-24
+1113,Zahin Uddin,Rajshahi,1080p Webcam,Electronics,2,55.0,completed,2026-04-08
+1114,Karim Akter,Rajshahi,Desk Lamp,Home Office,2,45.0,completed,2026-09-01
+1115,Ashik Mia,Chattogram,Phone Tripod Stand,Accessories,1,24.0,completed,2026-07-27
+1116,Hasib Akter,Dhaka,Ergonomic Chair Cushion,Home Office,1,38.0,completed,2026-06-26
+1117,Jannat Mia,Chattogram,Portable SSD 1TB,Electronics,3,95.0,completed,2026-05-09
+1118,Tania Islam,Rajshahi,Portable SSD 1TB,Electronics,1,95.0,completed,2026-04-05
+1119,Arif Akter,Rajshahi,1080p Webcam,Electronics,3,55.0,cancelled,2026-09-26
+1120,Sumaiya Hasan,Mymensingh,Smart LED Strip,Home Office,1,32.0,completed,2026-04-02
+1121,Mitu Ahmed,Rajshahi,USB-C Hub,Electronics,1,29.0,cancelled,2026-10-11
+1122,Mitu Mia,Rangpur,"Laptop Sleeve 15""",Accessories,4,22.0,completed,2026-01-07
+1123,Fahim Hasan,Chattogram,Desk Lamp,Home Office,1,45.0,cancelled,2026-05-10
+1124,Sabina Sarker,Dhaka,Wireless Mouse,Electronics,1,35.5,completed,2026-11-19
+1125,Riya Ahmed,Dhaka,Phone Tripod Stand,Accessories,2,24.0,completed,2026-05-08
+1126,Farhana Khan,Khulna,Ergonomic Chair Cushion,Home Office,2,38.0,completed,2026-09-25
+1127,Mehedi Sarker,Rangpur,1080p Webcam,Electronics,4,55.0,cancelled,2026-06-06
+1128,Fahim Uddin,Dhaka,Cable Organizer Kit,Accessories,1,16.5,pending,2026-11-17
+1129,Arif Hasan,Sylhet,USB-C Hub,Electronics,1,29.0,completed,2026-03-22
+1130,Rahim Chowdhury,Chattogram,Ergonomic Chair Cushion,Home Office,2,38.0,completed,2026-05-28
+1131,Hasib Hasan,Rajshahi,Desk Lamp,Home Office,1,45.0,completed,2026-05-16
+1132,Tasnim Talukder,Sylhet,"Laptop Sleeve 15""",Accessories,3,22.0,completed,2026-02-28
+1133,Maliha Akter,Sylhet,Wireless Charger Pad,Electronics,1,27.5,completed,2026-01-31
+1134,Sadia Talukder,Dhaka,Cable Organizer Kit,Accessories,3,16.5,refunded,2026-08-13
+1135,Farhana Sarker,Rajshahi,Cable Organizer Kit,Accessories,1,16.5,completed,2026-10-04
+1136,Lamia Sarker,Dhaka,Mechanical Keyboard,Electronics,4,85.0,pending,2026-11-06
+1137,Imran Ahmed,Dhaka,"Laptop Sleeve 15""",Accessories,3,22.0,completed,2026-01-11
+1138,Nayeem Begum,Khulna,Ergonomic Chair Cushion,Home Office,1,38.0,pending,2026-08-29
+1139,Sajid Begum,Chattogram,1080p Webcam,Electronics,1,55.0,completed,2026-11-22
+1140,Mahmud Sarker,Mymensingh,Desk Lamp,Home Office,1,45.0,completed,2026-12-10
+1141,Farhana Bhuiyan,Dhaka,Bluetooth Speaker,Electronics,2,48.0,completed,2026-07-25
+1142,Mahmud Talukder,Chattogram,Desk Lamp,Home Office,1,45.0,completed,2026-03-01
+1143,Nayeem Chowdhury,Barishal,Smart LED Strip,Home Office,5,32.0,completed,2026-10-05
+1144,Rashed Chowdhury,Dhaka,Monitor Stand,Home Office,1,60.0,pending,2026-11-17
+1145,Rashed Talukder,Dhaka,1080p Webcam,Electronics,2,55.0,refunded,2026-08-13
+1146,Zahin Mia,Chattogram,Mechanical Keyboard,Electronics,5,85.0,completed,2026-05-03
+1147,Hasib Hossain,Dhaka,Mechanical Keyboard,Electronics,2,85.0,completed,2026-02-28
+1148,Rashed Islam,Sylhet,USB-C Hub,Electronics,2,29.0,pending,2026-09-18
+1149,Hasib Hasan,Chattogram,Desk Lamp,Home Office,5,45.0,completed,2026-10-10
+1150,Tanvir Chowdhury,Dhaka,Ergonomic Chair Cushion,Home Office,2,38.0,refunded,2026-02-05
+1151,Imran Talukder,Khulna,Bluetooth Speaker,Electronics,1,48.0,pending,2026-05-17
+1152,Mahmud Ahmed,Dhaka,1080p Webcam,Electronics,3,55.0,completed,2026-12-04
+1153,Lamia Bhuiyan,Dhaka,Monitor Stand,Home Office,2,60.0,completed,2026-10-06
+1154,Mehedi Sarker,Rangpur,Smart LED Strip,Home Office,1,32.0,pending,2026-10-20
+1155,Mehedi Akter,Barishal,Bluetooth Speaker,Electronics,1,48.0,pending,2026-07-15
+1156,Mehedi Begum,Khulna,"Laptop Sleeve 15""",Accessories,5,22.0,completed,2026-01-19
+1157,Tanvir Khan,Mymensingh,Portable SSD 1TB,Electronics,4,95.0,refunded,2026-08-14
+1158,Farhana Khan,Rangpur,Mechanical Keyboard,Electronics,3,85.0,completed,2026-12-02
+1159,Tanvir Islam,Chattogram,1080p Webcam,Electronics,1,55.0,pending,2026-11-29
+1160,Karim Bhuiyan,Dhaka,"Laptop Sleeve 15""",Accessories,4,22.0,completed,2026-06-12

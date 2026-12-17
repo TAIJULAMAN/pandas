@@ -1,0 +1,7 @@
+order_id,customer_name,city,product,category,quantity,unit_price,status,order_date
+1001,Rahim Ahmed,Dhaka,Mechanical Keyboard,Electronics,1,85.0,completed,2026-11-04
+1002,Nadia Islam,Chattogram,Wireless Mouse,Electronics,2,35.5,completed,2026-11-07
+1003,Karim Hossain,Sylhet,Desk Lamp,Home Office,1,45.0,pending,2026-11-12
+1004,Farhana Akter,Dhaka,USB-C Hub,Electronics,3,29.0,completed,2026-11-18
+1005,Tanvir Hasan,Rajshahi,Monitor Stand,Home Office,1,60.0,refunded,2026-11-22
+1006,Sadia Rahman,Dhaka,Noise-Cancelling Headset,Electronics,1,120.0,completed,2026-12-02

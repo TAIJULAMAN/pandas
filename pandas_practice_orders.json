@@ -1,0 +1,68 @@
+[
+  {
+    "order_id": 1001,
+    "customer_name": "Rahim Ahmed",
+    "city": "Dhaka",
+    "product": "Mechanical Keyboard",
+    "category": "Electronics",
+    "quantity": 1,
+    "unit_price": 85.0,
+    "status": "completed",
+    "order_date": "2026-11-04"
+  },
+  {
+    "order_id": 1002,
+    "customer_name": "Nadia Islam",
+    "city": "Chattogram",
+    "product": "Wireless Mouse",
+    "category": "Electronics",
+    "quantity": 2,
+    "unit_price": 35.5,
+    "status": "completed",
+    "order_date": "2026-11-07"
+  },
+  {
+    "order_id": 1003,
+    "customer_name": "Karim Hossain",
+    "city": "Sylhet",
+    "product": "Desk Lamp",
+    "category": "Home Office",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "status": "pending",
+    "order_date": "2026-11-12"
+  },
+  {
+    "order_id": 1004,
+    "customer_name": "Farhana Akter",
+    "city": "Dhaka",
+    "product": "USB-C Hub",
+    "category": "Electronics",
+    "quantity": 3,
+    "unit_price": 29.0,
+    "status": "completed",
+    "order_date": "2026-11-18"
+  },
+  {
+    "order_id": 1005,
+    "customer_name": "Tanvir Hasan",
+    "city": "Rajshahi",
+    "product": "Monitor Stand",
+    "category": "Home Office",
+    "quantity": 1,
+    "unit_price": 60.0,
+    "status": "refunded",
+    "order_date": "2026-11-22"
+  },
+  {
+    "order_id": 1006,
+    "customer_name": "Sadia Rahman",
+    "city": "Dhaka",
+    "product": "Noise-Cancelling Headset",
+    "category": "Electronics",
+    "quantity": 1,
+    "unit_price": 120.0,
+    "status": "completed",
+    "order_date": "2026-12-02"
+  }
+]
